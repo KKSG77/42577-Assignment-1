@@ -1,0 +1,2 @@
+identified_users,identified_sessions,users_with_at_most_two,share_at_most_two,top_1pct_users,top_1pct_sessions,top_1pct_session_share,wash_in_exclusions,followup_exclusions,cohort_users,positives,coverage_end,validation_start,test_start,training_users,validation_users,test_users,test_positives,test_prevalence,selected_model
+21441,251689,12637,0.5893848234690546,215,78171,0.3105856831248088,102,241,21098,2393,2020-12-31T08:00:00+00:00,2018-06-01T07:00:00+00:00,2019-05-10T07:00:00+00:00,15804,3154,4230,361,0.08534278959810875,Random forest

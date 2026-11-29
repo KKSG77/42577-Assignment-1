@@ -1,0 +1,2 @@
+energy_kwh,occupied_port_hours,active_port_hours,overlapping_port_hours,overlap_hours_removed,inferred_zero_hours,observed_hours,unknown_hours,observed_outside_extract_hours
+2215518.7760260003,644901.2427777778,518287.28694444447,1269,129.10333333327435,778445,654999,99005,11

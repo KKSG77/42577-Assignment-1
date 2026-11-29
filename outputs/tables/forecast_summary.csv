@@ -1,0 +1,2 @@
+cutoff_local_day,eligible_train_share,fit_train_rows,baseline_train_rows,scored_test_rows,scored_station_count,fallback_station_count,fallback_test_rows,improved_station_count,irregular_station_days,incomplete_regular_station_days,mae_improvement_pct,example_station,example_day
+2019-03-11,0.6997938701720001,994032,994032,426432,39,6,936,33,351,4354,17.942696983742216,PALO ALTO CA / CAMBRIDGE #1,2020-02-04

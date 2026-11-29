@@ -1,0 +1,2 @@
+users_identified,eligible_users,excluded_users,excluded_pct,below_five_sessions,incomplete_features,threshold_sessions,selected_model,selected_k,silhouette,stability_ari,frequency_raw_skew,frequency_log_skew,energy_raw_skew,energy_log_skew
+21441,5979,15462,72.11417377920806,15462,0,5,K-means,2,0.2732382385928614,0.9211269834144669,4.146726595348144,1.6155646816151883,2.5553344329442567,0.1658215705907117

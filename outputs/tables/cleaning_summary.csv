@@ -1,0 +1,2 @@
+raw_rows,clean_rows,clean_stations,clean_ports,clean_missing_users,clean_missing_postcodes,first_arrival_pacific,last_arrival_pacific,extract_start_utc,extract_end_utc
+259415,259363,46,143,7674,8399,2011-07-29 20:17:00-07:00,2020-12-31 18:19:00-08:00,2011-07-29 07:00:00+00:00,2021-01-01 08:00:00+00:00

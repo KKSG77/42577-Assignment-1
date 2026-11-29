@@ -1,0 +1,11 @@
+check,rows_removed
+exact duplicates,4
+repeated event footprints,0
+missing station or port identity,0
+missing or invalid start,0
+invalid recorded connection duration,0
+invalid active duration,0
+active duration exceeds connection,45
+invalid energy,0
+positive energy with zero active time,0
+level 1 or 2 above 100 kW implied power,3
